@@ -1,0 +1,24 @@
+.verify-page-main-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: var(--black-color);
+}
+.verify-page-text-container{
+    font-size: 3rem;
+    font-weight: 900;
+    background:linear-gradient(90deg , green,blue,red  );
+    background-size: 200%;
+    background-clip: text;
+    color: transparent;
+    animation: text-animattion 3s infinite linear;
+}
+@keyframes text-animattion {
+    0%{
+        background-position:  0%;
+    }
+    100%{
+        background-position:  200%;  
+    }
+}

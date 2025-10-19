@@ -1,0 +1,51 @@
+.acdemic-card-main-container{
+   display: flex;
+   align-items: center;
+   gap: var(--space-sm);
+
+}
+.acdemic-card-container{
+     display: flex;
+     flex-direction: column;
+     border-radius: 10px;
+     padding: var(--space-xs);
+     width: 100%;
+     background: var( --card-background-color);
+     box-shadow: var( --box-shadow-light);
+
+}
+.acdemic-card-top-container{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+.acdemic-card-title{
+     font-size: var(--font-size-large);
+     font-weight: var(--font-weight-large);
+     color: var(--white-color);
+     text-transform: capitalize;
+     
+ 
+}
+.acdemic-card-icon-container{
+   font-size: var(--font-size-large);
+   color: var(--white-color);
+}
+.acdemic-card-buttom-container{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   margin-top: var(--space-sm);
+
+}
+.acdemic-card-count{
+   font-size: var(--font-size-title);
+   font-weight: var(--font-weight-heading);
+   color: var(--success-color);
+
+}
+.acdemic-card-btn-icon-container{
+   font-size: var(--font-size-large);
+   transform: rotate(-40deg);
+   color: var(--white-color);
+}

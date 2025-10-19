@@ -1,0 +1,21 @@
+.log-in-page-main-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4%;
+}
+.log-in-form-container{
+    width: 40em;
+}
+.log-in-page-container{
+    border: 1px solid gray;
+    padding: 50px 20px; 
+    border-radius: 10px;
+}
+.login-page-logo-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 1rem;
+
+}

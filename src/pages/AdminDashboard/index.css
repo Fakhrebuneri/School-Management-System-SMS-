@@ -1,0 +1,9 @@
+.admin-dashboard-title-container{
+    display: flex;
+    align-items: center;
+    font-size: 2.2rem;
+    margin: 1.2rem 0;
+    gap: 10px;
+    font-weight: var(--font-weight-title);
+    color: var(--title-text-color);
+}

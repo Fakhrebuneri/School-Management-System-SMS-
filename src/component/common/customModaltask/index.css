@@ -1,0 +1,27 @@
+.student-modle-show-task-title{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1em;
+  line-height: 1.7em;
+}
+.student-task-title{
+  font-size: var(--font-size-heading);
+  font-weight: var(--font-weight-subheading);
+} 
+.modal-task-description{
+  font-size: var(--font-size-subheading);
+  font-weight: var(--font-weight-text);
+}
+.modal-submit-btn-container{
+    display: flex;
+    width: 100%;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin-top: 1em;
+}
+.task-item{
+    display: flex;
+    flex-direction: column;
+     line-height: 1.4rem;
+     
+}

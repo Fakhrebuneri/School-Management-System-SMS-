@@ -1,0 +1,8 @@
+.custom-table{
+     box-shadow: 0 5px 10px rgba(128, 128, 128, 0.315);
+}
+.open-modal-btn{
+    border: none !important;
+    font-size: var(--font-size-title);
+    color: var( --primary-color);
+}

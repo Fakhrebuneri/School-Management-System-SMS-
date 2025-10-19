@@ -1,0 +1,56 @@
+.side-bar-menu-container {
+  font-size: var(--font-size-heading);
+  background-color: var(--white-color);
+  border-radius: 5px;
+  background: transparent;
+
+
+}
+
+.side-bar-menu-container .ant-menu-item {
+  color: var(--white-color);
+}
+.side-bar-menu-container .ant-menu-item:hover {
+  color: var(--white-color) !important;
+}
+.side-bar-menu-container .ant-menu-submenu-title {
+  color: var(--white-color);
+
+}
+
+.side-bar-menu-container .ant-menu-item:hover {
+  color: var(--white-color);
+}
+
+.side-bar-menu-container .ant-menu-item-selected {
+  color: var(--white-color);
+  background:  linear-gradient(195deg, rgb(73, 163, 241), rgb(26, 115, 232));
+}
+.side-bar-menu-container .ant-menu-item > a {
+  color: var(--white-color);
+}
+.sub-menu-item-container{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--white-color) !important;
+}
+
+.ant-menu-submenu .ant-menu {
+  background:transparent !important; 
+}
+
+.ant-menu-submenu-popup {
+  background-color: #1a1a1a !important;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.ant-menu-submenu-popup .ant-menu-item:hover {
+  background-color: #333 !important;
+  color: #fff !important;
+}
+.ant-menu-submenu-popup .ant-menu-item-selected{
+  color: var(--white-color);
+  background:  linear-gradient(195deg, rgb(73, 163, 241), rgb(26, 115, 232));
+}

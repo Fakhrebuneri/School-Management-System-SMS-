@@ -1,0 +1,19 @@
+/* .assign-task-main-container {
+    position: relative;
+    background: linear-gradient(90deg,rgb(87, 87, 190),rgb(0, 0, 0),);
+    z-index: 1;
+   
+} */
+
+/* .assign-tsk-main-container::after{
+    position: absolute;
+    width: 20rem;
+    height: 20rem;
+    content: "";
+    border-radius: 50%;
+    background: black;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+   z-index: 1000;
+} */
